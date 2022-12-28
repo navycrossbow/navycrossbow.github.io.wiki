@@ -1,1 +1,4 @@
-Welcome to the navycrossbow.github.io wiki!
+---
+title: "A Trip To the Zoo"
+tags: ["animals", "Chicago", "zoos"]
+---
